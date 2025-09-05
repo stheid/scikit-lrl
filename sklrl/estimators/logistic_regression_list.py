@@ -43,7 +43,7 @@ class LogisticRegressionList(BaseEstimator, ClassifierMixin):
 
         # Initialize parameters
         self.params_ = {
-            "weights": jnp.zeros((self.n_features_,s)),
+            "weights": jnp.zeros((self.n_features_, self.n_classes_)),
             "bias": jnp.zeros(self.n_classes_),
         }
 
